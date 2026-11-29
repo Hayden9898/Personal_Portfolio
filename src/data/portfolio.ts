@@ -10,6 +10,14 @@ export const education = {
 export const experience = [
   {
     role: "Software Engineer Intern",
+    company: "Persona",
+    companyUrl: "https://withpersona.com/",
+    logo: "/logos/persona.webp",
+    period: "Incoming Summer 2027",
+    preview: "/previews/persona.webp",
+  },
+  {
+    role: "Software Engineer Intern",
     company: "Shopify",
     companyUrl: "https://www.shopify.com/",
     logo: "/logos/shopify.webp",
