@@ -29,7 +29,7 @@ export const experience = [
   company: "Wealthsimple",
   companyUrl: "https://www.wealthsimple.com/en-ca",
   logo: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc5MSAHnP6L0Rc2m1RwM7NQXU-sAxXkazF-11XUYZjcQ&s=10",
-  period: "Sep 2026 - Present",
+  period: "Sep 2026 — Dec 2026",
   preview: "/previews/wealthsimple.webp",
   },
   {
